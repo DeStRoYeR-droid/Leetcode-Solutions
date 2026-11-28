@@ -1,0 +1,10 @@
+// Last updated: 28/11/2026, 10:07:32
+class Solution {
+public:
+    int passThePillow(int n, int time) {
+        time=time%(2*(n-1));
+        if(time<=n-1) return time+1;
+        time-=n-1;
+        return n-time;
+    }
+};
